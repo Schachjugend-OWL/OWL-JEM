@@ -1,0 +1,1021 @@
+{
+ "gruppen": [
+  {
+   "id": "u18",
+   "kurz": "U18",
+   "name": "U18",
+   "tnr": 1572415,
+   "system": "rundenturnier",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:41",
+   "figur": "king",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Lukas Wolek",
+     "nwz": 2009,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 2,
+     "name": "Nico Benjamin Glatt",
+     "nwz": 1954,
+     "verein": "SK Stukenbrock 1969"
+    },
+    {
+     "nr": 3,
+     "name": "Dinh An Le",
+     "nwz": 1937,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 4,
+     "name": "Leon Rutkowski",
+     "nwz": 1923,
+     "verein": "SV Königsspringer Lemgo"
+    },
+    {
+     "nr": 5,
+     "name": "Niclas Tegethoff",
+     "nwz": 1903,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 6,
+     "name": "Henry Leinen",
+     "nwz": 1863,
+     "verein": "Herforder SV Königsspringer"
+    },
+    {
+     "nr": 7,
+     "name": "Tim Maiwald",
+     "nwz": 1793,
+     "verein": "SG Bünde 1945"
+    },
+    {
+     "nr": 8,
+     "name": "Azzam Fahmi",
+     "nwz": 1748,
+     "verein": "Bielefelder SK von 1883"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u16",
+   "kurz": "U16",
+   "name": "U16",
+   "tnr": 1572416,
+   "system": "schweizer",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:42",
+   "figur": "queen",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Adam Popkiewicz",
+     "nwz": 2055,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 2,
+     "name": "Alexander Döding",
+     "nwz": 1977,
+     "verein": "Rhedaer SV von 1931"
+    },
+    {
+     "nr": 3,
+     "name": "Jelte Kleine",
+     "nwz": 1847,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 4,
+     "name": "Kilian Bartz",
+     "nwz": 1785,
+     "verein": "Brackweder SK von 1924"
+    },
+    {
+     "nr": 5,
+     "name": "Victor Burban",
+     "nwz": 1767,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 6,
+     "name": "Oleh Skakun",
+     "nwz": 1754,
+     "verein": "SK Halle 1946"
+    },
+    {
+     "nr": 7,
+     "name": "Artsvi Navasardyan",
+     "nwz": 1752,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 8,
+     "name": "Timo Maynert",
+     "nwz": 1681,
+     "verein": "SK Minden 08"
+    },
+    {
+     "nr": 9,
+     "name": "Ian Dean Bauer",
+     "nwz": 1665,
+     "verein": "SK Turm Lage 1926"
+    },
+    {
+     "nr": 10,
+     "name": "Jakob Strickmann",
+     "nwz": 1595,
+     "verein": "Rhedaer SV von 1931"
+    },
+    {
+     "nr": 11,
+     "name": "Lukas Kuithan",
+     "nwz": 1590,
+     "verein": "SV Soest 1926"
+    },
+    {
+     "nr": 12,
+     "name": "Joshua Heinrich Rekemeier",
+     "nwz": 0,
+     "verein": "SC Horn-Bad Meinberg"
+    },
+    {
+     "nr": 13,
+     "name": "Jonas Werth",
+     "nwz": 0,
+     "verein": "SG Kirchlengern 1991"
+    },
+    {
+     "nr": 14,
+     "name": "Jesper Wickemeyer",
+     "nwz": 0,
+     "verein": "SG Kirchlengern 1991"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u14",
+   "kurz": "U14",
+   "name": "U14",
+   "tnr": 1572417,
+   "system": "schweizer",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:43",
+   "figur": "rook",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Bogdan Burban",
+     "nwz": 1933,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 2,
+     "name": "Levi Paul Simon",
+     "nwz": 1901,
+     "verein": "SF Lieme"
+    },
+    {
+     "nr": 3,
+     "name": "Linus Becker",
+     "nwz": 1845,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 4,
+     "name": "Maximilian Wolek",
+     "nwz": 1842,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 5,
+     "name": "Thore Siebeneck",
+     "nwz": 1783,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 6,
+     "name": "Karlo Finn Hoffmann",
+     "nwz": 1657,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 7,
+     "name": "Nicolás Klarhorst",
+     "nwz": 1646,
+     "verein": "SV Königsspringer Lemgo"
+    },
+    {
+     "nr": 8,
+     "name": "Thomas Monkenbusch",
+     "nwz": 1641,
+     "verein": "Brackweder SK von 1924"
+    },
+    {
+     "nr": 9,
+     "name": "Yasin Delibas",
+     "nwz": 1613,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 10,
+     "name": "Michael Breitkreuz",
+     "nwz": 1596,
+     "verein": "Brackweder SK von 1924"
+    },
+    {
+     "nr": 11,
+     "name": "Mika Weyers",
+     "nwz": 1579,
+     "verein": "Herforder SV Königsspringer"
+    },
+    {
+     "nr": 12,
+     "name": "David Rempel",
+     "nwz": 1573,
+     "verein": "SK Minden 08"
+    },
+    {
+     "nr": 13,
+     "name": "Janoh Meyer",
+     "nwz": 1504,
+     "verein": "Brackweder SK von 1924"
+    },
+    {
+     "nr": 14,
+     "name": "Liron Svarqa",
+     "nwz": 1452,
+     "verein": "SG Bünde 1945"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u12",
+   "kurz": "U12",
+   "name": "U12",
+   "tnr": 1572418,
+   "system": "schweizer",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:43",
+   "figur": "bishop",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Benjamin Simon",
+     "nwz": 1764,
+     "verein": "SF Lieme"
+    },
+    {
+     "nr": 2,
+     "name": "Jay Winter",
+     "nwz": 1705,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 3,
+     "name": "Oliver Hartmann",
+     "nwz": 1659,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 4,
+     "name": "Jonathan Groß",
+     "nwz": 1579,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 5,
+     "name": "Felix Rose",
+     "nwz": 1568,
+     "verein": "SG Freibauer Lübbecke"
+    },
+    {
+     "nr": 6,
+     "name": "Liam Olfert",
+     "nwz": 1548,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 7,
+     "name": "Andrii Shen",
+     "nwz": 1515,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 8,
+     "name": "Anton Büttner",
+     "nwz": 1502,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 9,
+     "name": "Oskar Lambrecht",
+     "nwz": 1498,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 10,
+     "name": "Mihail Tanevski",
+     "nwz": 1458,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 11,
+     "name": "Kieran Hoang Tran",
+     "nwz": 1332,
+     "verein": "SK Minden 08"
+    },
+    {
+     "nr": 12,
+     "name": "Taylan Deniz",
+     "nwz": 1265,
+     "verein": "SV Königsspringer Lemgo"
+    },
+    {
+     "nr": 13,
+     "name": "Alexander Kraus",
+     "nwz": 1202,
+     "verein": "SK Minden 08"
+    },
+    {
+     "nr": 14,
+     "name": "Enel Schiller",
+     "nwz": 0,
+     "verein": "SG Bünde 1945"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u10",
+   "kurz": "U10",
+   "name": "U10",
+   "tnr": 1572419,
+   "system": "schweizer",
+   "runden": 7,
+   "ende": "04.01.",
+   "stand": "22.12.2026, 23:50",
+   "figur": "knight",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Yurii Makoveienko",
+     "nwz": 1636,
+     "verein": "LSV Turm Lippstadt"
+    },
+    {
+     "nr": 2,
+     "name": "Mattes Barkholtz",
+     "nwz": 1565,
+     "verein": "SG Bünde 1945"
+    },
+    {
+     "nr": 3,
+     "name": "Emil Jablinski",
+     "nwz": 1463,
+     "verein": "SK Steinhagen"
+    },
+    {
+     "nr": 4,
+     "name": "Leo Aschoff",
+     "nwz": 1384,
+     "verein": "Rhedaer SV von 1931"
+    },
+    {
+     "nr": 5,
+     "name": "Henrik Siebeneck",
+     "nwz": 1359,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 6,
+     "name": "Fiete Büttner",
+     "nwz": 1342,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 7,
+     "name": "Hendrik Pham",
+     "nwz": 1251,
+     "verein": "LSV Turm Lippstadt"
+    },
+    {
+     "nr": 8,
+     "name": "Nolan Bach Tran",
+     "nwz": 1215,
+     "verein": "SK Minden 08"
+    },
+    {
+     "nr": 9,
+     "name": "Timo Braunsdorf",
+     "nwz": 1203,
+     "verein": "Rhedaer SV von 1931"
+    },
+    {
+     "nr": 10,
+     "name": "Mathias Homme",
+     "nwz": 1195,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 11,
+     "name": "Sebastian Pahl",
+     "nwz": 1172,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 12,
+     "name": "Lian Hertenstein",
+     "nwz": 1167,
+     "verein": "SF Lieme"
+    },
+    {
+     "nr": 13,
+     "name": "Liam Nils Bates",
+     "nwz": 1104,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 14,
+     "name": "Friedrich Benedikt Bellin",
+     "nwz": 0,
+     "verein": "Herforder SV Königsspringer"
+    },
+    {
+     "nr": 15,
+     "name": "Louis Hertenstein",
+     "nwz": 0,
+     "verein": "SF Lieme"
+    },
+    {
+     "nr": 16,
+     "name": "Jonathan Hugo Löll",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u18w",
+   "kurz": "U18w",
+   "name": "U18 weiblich",
+   "tnr": 1572421,
+   "system": "rundenturnier",
+   "runden": 5,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:45",
+   "figur": "king",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Florentine Gruber",
+     "nwz": 1788,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 2,
+     "name": "Lotta Sophie Kowalzik",
+     "nwz": 1726,
+     "verein": "SK Turm Lage 1926"
+    },
+    {
+     "nr": 3,
+     "name": "Stascha Milivojevic",
+     "nwz": 1553,
+     "verein": "SV Bad Oeynhausen"
+    },
+    {
+     "nr": 4,
+     "name": "Letizia Marilena Weiner",
+     "nwz": 1545,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 5,
+     "name": "Liv Girod",
+     "nwz": 1531,
+     "verein": "Brackweder SK von 1924"
+    },
+    {
+     "nr": 6,
+     "name": "Jette Ristock",
+     "nwz": 1135,
+     "verein": "SC Porta Westfalica 1950"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u14w",
+   "kurz": "U14w",
+   "name": "U14 weiblich",
+   "tnr": 1572422,
+   "system": "rundenturnier",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:45",
+   "figur": "rook",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Viktoria Neumann",
+     "nwz": 1622,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 2,
+     "name": "Maya Sue McCann",
+     "nwz": 1483,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 3,
+     "name": "Jooke Ristock",
+     "nwz": 1483,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 4,
+     "name": "Svea Lindhorst",
+     "nwz": 1456,
+     "verein": "SF Lieme"
+    },
+    {
+     "nr": 5,
+     "name": "Fides Salome Salloch",
+     "nwz": 1433,
+     "verein": "SG Freibauer Lübbecke"
+    },
+    {
+     "nr": 6,
+     "name": "Amalia Kindermann",
+     "nwz": 1391,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 7,
+     "name": "Enna Bierhenke",
+     "nwz": 1381,
+     "verein": "SF Lieme"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u12w",
+   "kurz": "U12w",
+   "name": "U12 weiblich",
+   "tnr": 1572423,
+   "system": "rundenturnier",
+   "runden": 5,
+   "ende": "05.01.",
+   "stand": "22.12.2026, 23:46",
+   "figur": "bishop",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Emma Pugachova",
+     "nwz": 1343,
+     "verein": "SG Bünde 1945"
+    },
+    {
+     "nr": 2,
+     "name": "Annelie Goedeke",
+     "nwz": 1318,
+     "verein": "Rhedaer SV von 1931"
+    },
+    {
+     "nr": 3,
+     "name": "Kayle Lis McCann",
+     "nwz": 1149,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
+     "nr": 4,
+     "name": "Charlotte Neumann",
+     "nwz": 1139,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 5,
+     "name": "Adelina Rein",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 6,
+     "name": "Lilith Walter",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "u10w",
+   "kurz": "U10w",
+   "name": "U10 weiblich",
+   "tnr": 1572424,
+   "system": "rundenturnier",
+   "runden": 5,
+   "ende": "04.01.",
+   "stand": "22.12.2026, 23:49",
+   "figur": "knight",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Mia Müller",
+     "nwz": 1170,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 2,
+     "name": "Elizia Bade",
+     "nwz": 0,
+     "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 3,
+     "name": "Zoe Circene",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 4,
+     "name": "Carlotta Eick",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 5,
+     "name": "Katharina Neumann",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "02.01."
+  },
+  {
+   "id": "einsteiger",
+   "kurz": "Einsteiger",
+   "name": "Einsteiger",
+   "tnr": 1572420,
+   "system": "schweizer",
+   "runden": 7,
+   "ende": "05.01.",
+   "stand": "23.12.2026, 00:03",
+   "figur": "pawn",
+   "spieler": [
+    {
+     "nr": 1,
+     "name": "Amelie Brak",
+     "nwz": 0,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 2,
+     "name": "Anton Deleske",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 3,
+     "name": "Hannes Dieckmann",
+     "nwz": 0,
+     "verein": ""
+    },
+    {
+     "nr": 4,
+     "name": "Eliyar Dogan",
+     "nwz": 0,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 5,
+     "name": "Hector Henke",
+     "nwz": 0,
+     "verein": "SK Halle 1946"
+    },
+    {
+     "nr": 6,
+     "name": "Arij Khalil",
+     "nwz": 0,
+     "verein": "SG Kirchlengern 1991"
+    },
+    {
+     "nr": 7,
+     "name": "Ivan Khalil",
+     "nwz": 0,
+     "verein": "SG Kirchlengern 1991"
+    },
+    {
+     "nr": 8,
+     "name": "Paul Emil Kleinekathöfer",
+     "nwz": 0,
+     "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 9,
+     "name": "Till Kleinekathöfer",
+     "nwz": 0,
+     "verein": ""
+    },
+    {
+     "nr": 10,
+     "name": "Maximilian Plötz",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 11,
+     "name": "Marie Schaper",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 12,
+     "name": "Sophie Schaper",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 13,
+     "name": "Joschua Walter",
+     "nwz": 0,
+     "verein": "SC Porta Westfalica 1950"
+    }
+   ],
+   "paarungen": [],
+   "tabelle": [],
+   "beginn": "05.01."
+  }
+ ],
+ "beispiel": {
+  "system": "rundenturnier",
+  "runden": 7,
+  "spieler": [
+   {
+    "nr": 1,
+    "name": "Dora Dame",
+    "nwz": 0,
+    "verein": "SV Beispielhausen"
+   },
+   {
+    "nr": 2,
+    "name": "Kai König",
+    "nwz": 0,
+    "verein": "SC Musterstadt"
+   },
+   {
+    "nr": 3,
+    "name": "Tom Turm",
+    "nwz": 0,
+    "verein": "SV Beispielhausen"
+   },
+   {
+    "nr": 4,
+    "name": "Lotte Läufer",
+    "nwz": 0,
+    "verein": "SC Musterstadt"
+   },
+   {
+    "nr": 5,
+    "name": "Sina Springer",
+    "nwz": 0,
+    "verein": "SV Beispielhausen"
+   },
+   {
+    "nr": 6,
+    "name": "Ben Bauer",
+    "nwz": 0,
+    "verein": "SC Musterstadt"
+   },
+   {
+    "nr": 7,
+    "name": "Rosa Rochade",
+    "nwz": 0,
+    "verein": "SV Beispielhausen"
+   },
+   {
+    "nr": 8,
+    "name": "Paul Patt",
+    "nwz": 0,
+    "verein": "SC Musterstadt"
+   }
+  ],
+  "paarungen": [
+   [
+    {
+     "brett": 1,
+     "weiss": 1,
+     "schwarz": 8,
+     "ergebnis": "1-0"
+    },
+    {
+     "brett": 2,
+     "weiss": 2,
+     "schwarz": 7,
+     "ergebnis": "½-½"
+    },
+    {
+     "brett": 3,
+     "weiss": 3,
+     "schwarz": 6,
+     "ergebnis": "1-0"
+    },
+    {
+     "brett": 4,
+     "weiss": 4,
+     "schwarz": 5,
+     "ergebnis": "0-1"
+    }
+   ],
+   [
+    {
+     "brett": 1,
+     "weiss": 8,
+     "schwarz": 5,
+     "ergebnis": "0-1"
+    },
+    {
+     "brett": 2,
+     "weiss": 6,
+     "schwarz": 4,
+     "ergebnis": "½-½"
+    },
+    {
+     "brett": 3,
+     "weiss": 7,
+     "schwarz": 3,
+     "ergebnis": "0-1"
+    },
+    {
+     "brett": 4,
+     "weiss": 1,
+     "schwarz": 2,
+     "ergebnis": "1-0"
+    }
+   ],
+   [
+    {
+     "brett": 1,
+     "weiss": 2,
+     "schwarz": 8,
+     "ergebnis": "1-0"
+    },
+    {
+     "brett": 2,
+     "weiss": 3,
+     "schwarz": 1,
+     "ergebnis": "½-½"
+    },
+    {
+     "brett": 3,
+     "weiss": 4,
+     "schwarz": 7,
+     "ergebnis": "1-0"
+    },
+    {
+     "brett": 4,
+     "weiss": 5,
+     "schwarz": 6,
+     "ergebnis": "1-0"
+    }
+   ],
+   [
+    {
+     "brett": 1,
+     "weiss": 8,
+     "schwarz": 6,
+     "ergebnis": ""
+    },
+    {
+     "brett": 2,
+     "weiss": 7,
+     "schwarz": 5,
+     "ergebnis": "1-0"
+    },
+    {
+     "brett": 3,
+     "weiss": 1,
+     "schwarz": 4,
+     "ergebnis": ""
+    },
+    {
+     "brett": 4,
+     "weiss": 2,
+     "schwarz": 3,
+     "ergebnis": ""
+    }
+   ]
+  ],
+  "tabelle": [
+   {
+    "platz": 1,
+    "nr": 5,
+    "punkte": 3,
+    "wertung": [
+     2.0,
+     3
+    ]
+   },
+   {
+    "platz": 2,
+    "nr": 1,
+    "punkte": 2.5,
+    "wertung": [
+     2.75,
+     2
+    ]
+   },
+   {
+    "platz": 3,
+    "nr": 3,
+    "punkte": 2.5,
+    "wertung": [
+     2.25,
+     2
+    ]
+   },
+   {
+    "platz": 4,
+    "nr": 4,
+    "punkte": 1.5,
+    "wertung": [
+     0.75,
+     1
+    ]
+   },
+   {
+    "platz": 5,
+    "nr": 2,
+    "punkte": 1.5,
+    "wertung": [
+     0.25,
+     1
+    ]
+   },
+   {
+    "platz": 6,
+    "nr": 6,
+    "punkte": 0.5,
+    "wertung": [
+     0.75,
+     0
+    ]
+   },
+   {
+    "platz": 7,
+    "nr": 7,
+    "punkte": 0.5,
+    "wertung": [
+     0.75,
+     0
+    ]
+   },
+   {
+    "platz": 8,
+    "nr": 8,
+    "punkte": 0,
+    "wertung": [
+     0.0,
+     0
+    ]
+   }
+  ],
+  "wertungen": [
+   "Sonneborn-Berger",
+   "Siege"
+  ],
+  "tabelleNach": 3
+ }
+}

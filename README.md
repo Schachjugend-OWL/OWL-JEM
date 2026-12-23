@@ -1,1 +1,7 @@
-# OWL-JEM
+# OWL JEM 2027
+
+Turnierseite der OWL-Jugendeinzelmeisterschaft 2027 mit Startlisten, Paarungen und Tabellen.
+
+- `index.html`: die Seite
+- `data.json`: alle Turnierdaten. Für neue Paarungen und Ergebnisse wird nur diese Datei geändert.
+- `outfit.woff2`: Schrift Outfit, liegt hier, damit keine Verbindung zu Google nötig ist (Lizenz in `outfit-LICENSE.txt`)
