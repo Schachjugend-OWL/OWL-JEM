@@ -49,6 +49,7 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 .empty{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:clamp(20px,4vw,40px)}.empty svg{width:clamp(70px,14vw,150px);fill:var(--dk)}.empty p{margin:8px 0 18px;max-width:56ch}
 .src{color:var(--soft);font-size:15px;margin-top:18px}a{color:inherit}
 #extra{padding-top:clamp(24px,3vw,40px)}#extra ul{list-style:none;margin:14px 0 10px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}#extra li{background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:16px 20px}#extra b{display:block;font-size:20px;font-weight:600}#extra p{color:var(--soft);font-size:15px}
+footer{padding-block:18px}footer a{display:inline-block;padding:10px 0}
 #clubs{background:var(--lt);color:var(--navy);padding-block:clamp(28px,4vw,56px)}#clubs ol{list-style:none;padding:0;margin:22px 0 0;columns:2;column-gap:48px}
 #clubs button{display:grid;grid-template-columns:minmax(0,15em) 1fr;gap:12px;align-items:center;width:100%;background:none;padding:4px 0;text-align:left;font-weight:500;break-inside:avoid}#clubs li{break-inside:avoid}
 #clubs i{display:flex;align-items:center;gap:8px;font-style:normal;font-weight:700}#clubs i::before{content:"";height:20px;width:calc((100% - 34px)*var(--p));background:#1f43c4;border-radius:0 4px 4px 0}#clubs button:hover i::before{background:var(--navy)}
@@ -81,6 +82,7 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 <p>Für U14 bis U18, auch weiblich. Änderungen vorbehalten.</p></section>
 <main class="w" id="detail"><p>Daten werden geladen …</p></main>
 <section id="clubs" hidden><div class="w"><h2 id="ct"></h2><ol id="cl"></ol></div></section>
+<footer class="w"><a href="impressum.html">Impressum</a></footer>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
