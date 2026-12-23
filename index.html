@@ -48,12 +48,13 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 .pair .a,.pair .s{font-weight:600;display:flex;align-items:center}.pair .a{justify-content:flex-end;text-align:right}.pair .a::before,.pair .a::after,.pair .s::before{flex:none}.pair .a::after,.pair .s::before{content:"";display:inline-block;width:.72em;height:.72em;border:2px solid var(--ink);border-radius:3px;background:#fff;margin-left:10px}.pair .s::before{background:var(--navy);border-color:var(--soft);margin:0 10px 0 0}
 .empty{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:clamp(20px,4vw,40px)}.empty svg{width:clamp(70px,14vw,150px);fill:var(--dk)}.empty p{margin:8px 0 18px;max-width:56ch}
 .src{color:var(--soft);font-size:15px;margin-top:18px}a{color:inherit}
+#extra{padding-top:clamp(24px,3vw,40px)}#extra ul{list-style:none;margin:14px 0 10px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}#extra li{background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:16px 20px}#extra b{display:block;font-size:20px;font-weight:600}#extra p{color:var(--soft);font-size:15px}
 #clubs{background:var(--lt);color:var(--navy);padding-block:clamp(28px,4vw,56px)}#clubs ol{list-style:none;padding:0;margin:22px 0 0;columns:2;column-gap:48px}
 #clubs button{display:grid;grid-template-columns:minmax(0,15em) 1fr;gap:12px;align-items:center;width:100%;background:none;padding:4px 0;text-align:left;font-weight:500;break-inside:avoid}#clubs li{break-inside:avoid}
 #clubs i{display:flex;align-items:center;gap:8px;font-style:normal;font-weight:700}#clubs i::before{content:"";height:20px;width:calc((100% - 34px)*var(--p));background:#1f43c4;border-radius:0 4px 4px 0}#clubs button:hover i::before{background:var(--navy)}
 #aus{padding-bottom:22px}#aus ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
 #aus a{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;align-items:center;min-height:52px;padding:10px;border-top:1px solid var(--line);text-decoration:none}#aus b{font-weight:600;text-decoration:underline;text-underline-offset:3px}#aus span{color:var(--soft);font-size:15px}
-@media(max-width:760px){#clubs ol{columns:1}}
+@media(max-width:760px){#clubs ol{columns:1}#extra ul{grid-template-columns:1fr}}
 @media(max-width:600px){.tools{flex-wrap:wrap}.tools input{flex:1 1 100%}.tools button{flex:1}#board{grid-template-columns:1fr 1fr}#board a{aspect-ratio:1/.62}#board a:nth-child(n){background:var(--dk);color:#fff}#board a:nth-child(4n+2),#board a:nth-child(4n+3){background:var(--lt);color:var(--navy)}#board a:nth-child(n) svg{fill:#fff;opacity:.24}#board a:nth-child(4n+2) svg,#board a:nth-child(4n+3) svg{fill:#1f43c4;opacity:.3}#board a[aria-current]:nth-child(n){background:var(--yel);color:var(--navy)}#board a[aria-current]:nth-child(n) svg{fill:var(--navy);opacity:.9}
 #board b{font-size:32px}#board .ein{font-size:26px}
 .c{display:none}td em{display:block}td,th{padding-inline:6px}.tabs{width:100%}.tabs button{flex:1;padding-inline:6px}
@@ -74,6 +75,10 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 <div class="tools"><input id="q" type="search" placeholder="Name oder Verein suchen" aria-label="Name oder Verein suchen" autocomplete="off"><button class="main" id="go" aria-expanded="false" aria-controls="aus">Ausschreibungen</button></div></header>
 <section class="w" id="aus" aria-label="Ausschreibungen" hidden><ul></ul></section>
 <nav id="board" aria-label="Altersklassen"></nav>
+<section class="w" id="extra"><h3>Rahmenprogramm am Abend</h3><ul>
+<li><b>Offenes Blitzturnier</b><span>Sonntag, 3. Januar, 20:00 bis 22:30 Uhr</span></li>
+<li><b>Offenes Tandemturnier</b><span>Montag, 4. Januar, 20:00 bis 22:00 Uhr</span></li></ul>
+<p>Für U14 bis U18, auch weiblich. Änderungen vorbehalten.</p></section>
 <main class="w" id="detail"><p>Daten werden geladen …</p></main>
 <section id="clubs" hidden><div class="w"><h2 id="ct"></h2><ol id="cl"></ol></div></section>
 <script>
