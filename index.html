@@ -99,7 +99,7 @@ const AUS=[
 const aus=a=>`href="ausschreibungen/${a.datei}" target="_blank" rel="noopener"`;
 const grp=()=>D.gruppen.find(g=>g.id===S.ak)||D.gruppen[0];
 const who=(v,n)=>v.spieler.find(s=>s.nr===n)?.name||'spielfrei';
-const sys=g=>g.system==='schweizer'?'Schweizer System':'Jeder gegen jeden';
+const sys=g=>g.system==='schweizer'?'Schweizer System':'Rundensystem';
 const list=(a,withAk)=>`<table><thead><tr><th class="n">${withAk?'AK':'Nr.'}</th><th>Name</th><th class="c">Verein</th><th class="n">NWZ</th></tr></thead><tbody>${a.map(s=>`<tr><td class="n">${withAk?`<a href="#${esc(s.g.id)}">${esc(s.g.kurz)}</a>`:s.nr}</td><td><b>${esc(s.name)}</b><em>${esc(s.verein)}</em></td><td class="c">${esc(nz(s.verein))}</td><td class="n">${esc(nz(s.nwz))}</td></tr>`).join('')}</tbody></table>`;
 const pairs=(v,r)=>`<ul class="pair">${v.paarungen[r].map(p=>`<li><i>${esc(p.brett)}</i><span class="a">${esc(who(v,p.weiss))}</span><span class="r${p.ergebnis?'':' on'}">${p.ergebnis?esc(p.ergebnis.replace('-',' : ')):'offen'}</span><span class="s">${esc(who(v,p.schwarz))}</span></li>`).join('')}</ul>`;
 const table=v=>`<table><thead><tr><th class="n">Platz</th><th>Name</th><th class="n">Punkte</th>${(v.wertungen||[]).map(w=>`<th class="n c">${esc(w)}</th>`).join('')}</tr></thead><tbody>${v.tabelle.map(t=>`<tr><td class="n">${esc(t.platz)}</td><td><b>${esc(who(v,t.nr))}</b><em>${esc(v.spieler.find(s=>s.nr===t.nr)?.verein)}</em></td><td class="n"><b>${esc(num(t.punkte))}</b></td>${(t.wertung||[]).map(w=>`<td class="n c">${esc(dec(w))}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
