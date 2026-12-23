@@ -47,6 +47,7 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 .pair .a,.pair .s{font-weight:600;display:flex;align-items:center}.pair .a{justify-content:flex-end;text-align:right}.pair .a::before,.pair .a::after,.pair .s::before{flex:none}.pair .a::after,.pair .s::before{content:"";display:inline-block;width:.72em;height:.72em;border:2px solid var(--ink);border-radius:3px;background:#fff;margin-left:10px}.pair .s::before{background:var(--navy);border-color:var(--soft);margin:0 10px 0 0}
 .empty{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:clamp(20px,4vw,40px)}.empty svg{width:clamp(70px,14vw,150px);fill:var(--dk)}.empty p{margin:8px 0 0;max-width:56ch}
 .src{color:var(--soft);font-size:15px;margin-top:18px}a{color:inherit}
+#neu:not(:empty){background:var(--yel);color:var(--navy);padding-block:14px}#neu h2{font-size:20px;letter-spacing:0;margin-bottom:4px}#neu p{font-size:18px;font-weight:500;overflow-wrap:anywhere}#neu p+p{margin-top:8px}#neu small{font-size:15px;font-weight:400;margin-left:8px;white-space:nowrap}
 #extra{padding-top:clamp(24px,3vw,40px)}#extra ul{list-style:none;margin:14px 0 10px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#extra li{background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:16px 20px}#extra b{display:block;font-size:20px;font-weight:600}#extra p{color:var(--soft);font-size:15px}
 footer{padding-block:18px}footer a{display:inline-block;padding:10px 24px 10px 0}
 #clubs{background:var(--lt);color:var(--navy);padding-block:clamp(28px,4vw,56px)}#clubs ol{list-style:none;padding:0;margin:22px 0 0;columns:2;column-gap:48px}
@@ -71,6 +72,7 @@ footer{padding-block:18px}footer a{display:inline-block;padding:10px 24px 10px 0
 <symbol id="queen" viewBox="0 0 100 100"><use href="#ba"/><circle cx="17" cy="25" r="6"/><circle cx="36" cy="14" r="6"/><circle cx="64" cy="14" r="6"/><circle cx="83" cy="25" r="6"/><path d="M17 27l15 17 4-28 14 25 14-25 4 28 15-17-13 50H30z"/></symbol>
 <symbol id="king" viewBox="0 0 100 100"><use href="#ba"/><path d="M46 4h8v7h7v8h-7v9h-8v-9h-7v-8h7z"/><path d="M50 36q8-10 20-8 17 5 10 25-4 11-11 24H31q-7-13-11-24-7-20 10-25 12-2 20 8z"/></symbol>
 </defs></svg>
+<div id="neu" role="status"></div>
 <header class="w"><div><h1>OWL JEM 2027</h1><p id="when">Jugendeinzelmeisterschaft, 2. bis 5. Januar 2027</p></div>
 <div class="tools"><input id="q" type="search" placeholder="Name oder Verein suchen" aria-label="Name oder Verein suchen" autocomplete="off"><a class="btn" href="zeitplan.html">Zeitplan</a><a class="btn" href="regeln.html">Regeln</a><button class="main" id="go" aria-expanded="false" aria-controls="aus">Ausschreibungen</button></div></header>
 <section class="w" id="aus" aria-label="Ausschreibungen" hidden><ul></ul></section>
@@ -147,8 +149,14 @@ $('aus').firstChild.innerHTML=AUS.map(a=>`<li><a ${aus(a)}><b>${a.name}</b><span
 const FOLGE=['u18','u18w','u16','u14','u14w','u12','u12w','u10','u10w','einsteiger'],platz=g=>{const i=FOLGE.indexOf(g.id);return i<0?FOLGE.length:i};
 let raw;
 const load=async()=>{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw 0;const t=await r.text();if(t===raw)return false;D=JSON.parse(t);raw=t;D.gruppen.sort((a,b)=>platz(a)-platz(b));return true};
-const refresh=async()=>{try{if(await load()){draw();clubs()}}catch{}};
+const news=async()=>{try{
+  const r=await fetch('aktuelles.json',{cache:'no-cache'});if(!r.ok)return;
+  const m=(await r.json()).meldungen,h=m.length?`<div class="w"><h2>Aktuelles</h2>${m.map(x=>`<p>${esc(x.text)}<small>${esc(x.zeit)}</small></p>`).join('')}</div>`:'';
+  if(news.html!==h)$('neu').innerHTML=news.html=h;
+}catch{}};
+const refresh=async()=>{news();try{if(await load()){draw();clubs()}}catch{}};
 const start=async()=>{
+  news();
   try{await load()}catch{$('detail').innerHTML='<p>Die Turnierdaten konnten nicht geladen werden. Bitte lade die Seite neu.</p>';return}
   route();draw();clubs();
   setInterval(refresh,300000);
