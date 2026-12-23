@@ -18,7 +18,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;bo
 .main{background:var(--dk);color:#fff}.ghost{background:none;box-shadow:inset 0 0 0 2px currentColor}
 header{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between;padding-block:26px 22px}
 header p{color:var(--soft);margin-top:6px}
-.tools{display:flex;gap:10px;flex:1 1 320px;max-width:560px}
+.tools{display:flex;gap:10px;flex:1 1 520px;max-width:760px}.btn{display:flex;align-items:center;justify-content:center;height:48px;padding:0 18px;border-radius:8px;background:var(--lt);color:var(--navy);font-weight:600;text-decoration:none}
 input{flex:1;height:48px;border:2px solid var(--line);border-radius:8px;background:var(--bg);padding:0 14px}input::placeholder{color:var(--soft)}
 .tools button{height:48px;flex:none}
 #board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -37,7 +37,6 @@ input{flex:1;height:48px;border:2px solid var(--line);border-radius:8px;backgrou
 .head{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}
 .head p{color:var(--soft);margin-top:8px}
 .tabs{display:flex;gap:4px;background:var(--line);border-radius:10px;padding:4px}.tabs button{background:none;padding:6px 16px;border-radius:7px}.tabs [aria-selected=true]{background:var(--bg);color:var(--ink)}
-#demo{background:var(--yel);color:var(--navy);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px 16px;border-radius:8px;margin-top:22px;font-weight:500}
 #out{margin-top:22px}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:500;color:var(--soft);font-size:15px;padding:6px 10px}
 td{padding:11px 10px;border-top:1px solid var(--line);font-size:17px}.n{text-align:right;width:1%;white-space:nowrap}td:first-child{color:var(--soft)}
@@ -46,7 +45,7 @@ td b{font-weight:600}td em{display:none;font-style:normal;color:var(--soft);font
 .pair{list-style:none;margin:0;padding:0}.pair li{display:grid;grid-template-columns:44px 1fr 92px 1fr;align-items:center;gap:12px;padding:12px 10px;border-top:1px solid var(--line);font-size:18px}
 .pair i{font-style:normal;color:var(--soft)}.pair .r{background:var(--line);border-radius:6px;text-align:center;font-weight:700;padding:5px 0;white-space:nowrap}.pair .on{background:var(--yel);color:var(--navy);font-weight:600;font-size:15px;padding:7px 0}
 .pair .a,.pair .s{font-weight:600;display:flex;align-items:center}.pair .a{justify-content:flex-end;text-align:right}.pair .a::before,.pair .a::after,.pair .s::before{flex:none}.pair .a::after,.pair .s::before{content:"";display:inline-block;width:.72em;height:.72em;border:2px solid var(--ink);border-radius:3px;background:#fff;margin-left:10px}.pair .s::before{background:var(--navy);border-color:var(--soft);margin:0 10px 0 0}
-.empty{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:clamp(20px,4vw,40px)}.empty svg{width:clamp(70px,14vw,150px);fill:var(--dk)}.empty p{margin:8px 0 18px;max-width:56ch}
+.empty{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:clamp(20px,4vw,40px)}.empty svg{width:clamp(70px,14vw,150px);fill:var(--dk)}.empty p{margin:8px 0 0;max-width:56ch}
 .src{color:var(--soft);font-size:15px;margin-top:18px}a{color:inherit}
 #extra{padding-top:clamp(24px,3vw,40px)}#extra ul{list-style:none;margin:14px 0 10px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#extra li{background:light-dark(#eef2ff,#141d4a);border-radius:12px;padding:16px 20px}#extra b{display:block;font-size:20px;font-weight:600}#extra p{color:var(--soft);font-size:15px}
 footer{padding-block:18px}footer a{display:inline-block;padding:10px 24px 10px 0}
@@ -56,7 +55,7 @@ footer{padding-block:18px}footer a{display:inline-block;padding:10px 24px 10px 0
 #aus{padding-bottom:22px}#aus ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
 #aus a{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;align-items:center;min-height:52px;padding:10px;border-top:1px solid var(--line);text-decoration:none}#aus b{font-weight:600;text-decoration:underline;text-underline-offset:3px}#aus span{color:var(--soft);font-size:15px}
 @media(max-width:760px){#clubs ol{columns:1}#extra ul{grid-template-columns:1fr}}
-@media(max-width:600px){.tools{flex-wrap:wrap}.tools input{flex:1 1 100%}.tools button{flex:1}#board{grid-template-columns:1fr 1fr}#board a{aspect-ratio:1/.62}#board a:nth-child(n){background:var(--dk);color:#fff}#board a:nth-child(4n+2),#board a:nth-child(4n+3){background:var(--lt);color:var(--navy)}#board a:nth-child(n) svg{fill:#fff;opacity:.24}#board a:nth-child(4n+2) svg,#board a:nth-child(4n+3) svg{fill:#1f43c4;opacity:.3}#board a[aria-current]:nth-child(n){background:var(--yel);color:var(--navy)}#board a[aria-current]:nth-child(n) svg{fill:var(--navy);opacity:.9}
+@media(max-width:600px){.tools{flex-wrap:wrap}.tools input{flex:1 1 100%}.tools button{flex:1 1 100%}.btn{flex:1}#board{grid-template-columns:1fr 1fr}#board a{aspect-ratio:1/.62}#board a:nth-child(n){background:var(--dk);color:#fff}#board a:nth-child(4n+2),#board a:nth-child(4n+3){background:var(--lt);color:var(--navy)}#board a:nth-child(n) svg{fill:#fff;opacity:.24}#board a:nth-child(4n+2) svg,#board a:nth-child(4n+3) svg{fill:#1f43c4;opacity:.3}#board a[aria-current]:nth-child(n){background:var(--yel);color:var(--navy)}#board a[aria-current]:nth-child(n) svg{fill:var(--navy);opacity:.9}
 #board b{font-size:32px}#board .ein{font-size:26px}
 .c{display:none}td em{display:block}td,th{padding-inline:6px}.tabs{width:100%}.tabs button{flex:1;padding-inline:6px}
 .pair li{grid-template-columns:28px 1fr 78px;gap:2px 10px;padding-inline:4px}.pair i{grid-row:1/3}.pair .a{justify-content:flex-start;text-align:left}.pair .a::after{display:none}.pair .a::before{content:"";display:inline-block;width:.72em;height:.72em;border:2px solid var(--soft);border-radius:3px;background:#fff;margin-right:10px}.pair .r{grid-column:3;grid-row:1/3}.pair .s{grid-column:2}
@@ -73,14 +72,14 @@ footer{padding-block:18px}footer a{display:inline-block;padding:10px 24px 10px 0
 <symbol id="king" viewBox="0 0 100 100"><use href="#ba"/><path d="M46 4h8v7h7v8h-7v9h-8v-9h-7v-8h7z"/><path d="M50 36q8-10 20-8 17 5 10 25-4 11-11 24H31q-7-13-11-24-7-20 10-25 12-2 20 8z"/></symbol>
 </defs></svg>
 <header class="w"><div><h1>OWL JEM 2027</h1><p id="when">Jugendeinzelmeisterschaft, 2. bis 5. Januar 2027</p></div>
-<div class="tools"><input id="q" type="search" placeholder="Name oder Verein suchen" aria-label="Name oder Verein suchen" autocomplete="off"><button class="main" id="go" aria-expanded="false" aria-controls="aus">Ausschreibungen</button></div></header>
+<div class="tools"><input id="q" type="search" placeholder="Name oder Verein suchen" aria-label="Name oder Verein suchen" autocomplete="off"><a class="btn" href="zeitplan.html">Zeitplan</a><a class="btn" href="regeln.html">Regeln</a><button class="main" id="go" aria-expanded="false" aria-controls="aus">Ausschreibungen</button></div></header>
 <section class="w" id="aus" aria-label="Ausschreibungen" hidden><ul></ul></section>
 <nav id="board" aria-label="Altersklassen"></nav>
 <section class="w" id="extra"><h3>Rahmenprogramm</h3><ul>
 <li><b>Workshop für Eltern</b><span>Sonntag, 3. Januar, 15:00 Uhr</span><p>Mit Christian Brunke aus Bünde. Kostenlos und ohne Anmeldung.</p></li>
 <li><b>Offenes Blitzturnier</b><span>Sonntag, 3. Januar, 20:00 bis 22:30 Uhr</span><p>Für U14 bis U18, auch weiblich.</p></li>
 <li><b>Offenes Tandemturnier</b><span>Montag, 4. Januar, 20:00 bis 22:00 Uhr</span><p>Für U14 bis U18, auch weiblich.</p></li></ul>
-<p>Änderungen vorbehalten.</p></section>
+<p>Änderungen vorbehalten. Alle Rundenzeiten stehen im <a href="zeitplan.html">Zeitplan</a>.</p></section>
 <main class="w" id="detail"><p>Daten werden geladen …</p></main>
 <section id="clubs" hidden><div class="w"><h2 id="ct"></h2><ol id="cl"></ol></div></section>
 <footer class="w"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></footer>
@@ -91,7 +90,7 @@ const ic=f=>`<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#${esc(f)}
 const num=x=>String(x).replace('.5','½').replace(/^0½/,'½');
 const dec=x=>String(x).replace('.',',');
 const nz=x=>x?x:'–';
-let D,S={ak:'u18',tab:'',rd:0,demo:false,q:''};
+let D,S={ak:'u18',tab:'',rd:0,q:''};
 const AUS=[
   {name:'U12 bis U18, auch weiblich',datei:'OWL-JEM-2027-U12-bis-U18.pdf',termin:'2. bis 5. Januar',ids:['u18','u16','u14','u12','u18w','u14w','u12w']},
   {name:'U10 und U10 weiblich',datei:'OWL-JEM-2027-U10.pdf',termin:'2. bis 4. Januar',ids:['u10','u10w']},
@@ -99,13 +98,12 @@ const AUS=[
 ];
 const aus=a=>`href="ausschreibungen/${a.datei}" target="_blank" rel="noopener"`;
 const grp=()=>D.gruppen.find(g=>g.id===S.ak)||D.gruppen[0];
-const view=g=>S.demo?{...g,...D.beispiel}:g;
 const who=(v,n)=>v.spieler.find(s=>s.nr===n)?.name||'spielfrei';
 const sys=g=>g.system==='schweizer'?'Schweizer System':'Jeder gegen jeden';
 const list=(a,withAk)=>`<table><thead><tr><th class="n">${withAk?'AK':'Nr.'}</th><th>Name</th><th class="c">Verein</th><th class="n">NWZ</th></tr></thead><tbody>${a.map(s=>`<tr><td class="n">${withAk?`<a href="#${esc(s.g.id)}">${esc(s.g.kurz)}</a>`:s.nr}</td><td><b>${esc(s.name)}</b><em>${esc(s.verein)}</em></td><td class="c">${esc(nz(s.verein))}</td><td class="n">${esc(nz(s.nwz))}</td></tr>`).join('')}</tbody></table>`;
 const pairs=(v,r)=>`<ul class="pair">${v.paarungen[r].map(p=>`<li><i>${esc(p.brett)}</i><span class="a">${esc(who(v,p.weiss))}</span><span class="r${p.ergebnis?'':' on'}">${p.ergebnis?esc(p.ergebnis.replace('-',' : ')):'offen'}</span><span class="s">${esc(who(v,p.schwarz))}</span></li>`).join('')}</ul>`;
 const table=v=>`<table><thead><tr><th class="n">Platz</th><th>Name</th><th class="n">Punkte</th>${(v.wertungen||[]).map(w=>`<th class="n c">${esc(w)}</th>`).join('')}</tr></thead><tbody>${v.tabelle.map(t=>`<tr><td class="n">${esc(t.platz)}</td><td><b>${esc(who(v,t.nr))}</b><em>${esc(v.spieler.find(s=>s.nr===t.nr)?.verein)}</em></td><td class="n"><b>${esc(num(t.punkte))}</b></td>${(t.wertung||[]).map(w=>`<td class="n c">${esc(dec(w))}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-const empty=(g,t,p)=>`<div class="empty">${ic(g.figur)}<div><h3>${t}</h3><p>${p}</p><button class="main" data-demo="1">Beispiel ansehen</button></div></div>`;
+const empty=(g,t,p)=>`<div class="empty">${ic(g.figur)}<div><h3>${t}</h3><p>${p}</p></div></div>`;
 function board(){
   $('board').innerHTML=D.gruppen.map(g=>`<a href="#${esc(g.id)}"${g.id===S.ak&&!S.q?' aria-current="true"':''}>${ic(g.figur)}<b${g.kurz.length>5?' class="ein"':''}>${esc(g.name).replace(' weiblich','<small>weiblich</small>')}</b><span>${g.spieler.length} dabei</span></a>`).join('');
 }
@@ -115,13 +113,13 @@ function detail(){
     const h=D.gruppen.flatMap(g=>g.spieler.filter(s=>(s.name+' '+s.verein).toLowerCase().includes(q)).map(s=>({...s,g})));
     $('detail').innerHTML=`<div class="head"><div><h2>${h.length?h.length+' Treffer':'Kein Treffer'}</h2><p>Suche nach „${esc(S.q.trim())}“ in allen Altersklassen</p></div><button class="ghost" data-clear="1">Suche schließen</button></div><div id="out">${h.length?list(h,true):'<p>Probiere nur den Nachnamen oder einen Teil des Vereins.</p>'}</div>`;return;
   }
-  const g=grp(),v=view(g),n=v.paarungen.length,tab=S.tab||(n?'p':'t'),r=S.rd&&S.rd<=n?S.rd:n;
+  const g=grp(),v=g,n=v.paarungen.length,tab=S.tab||(n?'p':'t'),r=S.rd&&S.rd<=n?S.rd:n;
   const T=[['t','Startliste'],['p','Paarungen'],['s','Tabelle']];
   let o;
   if(tab==='t')o=list(v.spieler);
   else if(tab==='p')o=n?`<div class="rounds">${Array.from({length:v.runden},(_,i)=>`<button data-rd="${i+1}" aria-label="Runde ${i+1}" aria-pressed="${i+1===r}"${i<n?'':' disabled'}>${i+1}</button>`).join('')}</div><h3>Runde ${r} von ${v.runden}</h3>${pairs(v,r-1)}`:empty(g,'Runde 1 ist noch nicht gelost','Sobald die Paarungen feststehen, stehen hier Brett, Weiß, Schwarz und Ergebnis.');
   else o=v.tabelle.length?`<h3>Stand nach Runde ${esc(v.tabelleNach)}</h3>`+table(v):empty(g,'Noch keine Tabelle','Nach den ersten Ergebnissen stehen hier Platz, Punkte und Feinwertung.');
-  $('detail').innerHTML=`<div class="head"><div><h2>${esc(g.name)}</h2><p>${S.demo?`Beispielturnier mit ${v.spieler.length} Spielern, ${v.runden} Runden`:`${sys(v)}, ${v.runden} Runden, ${g.beginn===g.ende?'nur am '+esc(g.ende):esc(g.beginn)+' bis '+esc(g.ende)}, <a ${aus(AUS.find(a=>a.ids.includes(g.id)))}>Ausschreibung (PDF)</a>`}</p></div><div class="tabs" role="tablist">${T.map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${k===tab}">${t}</button>`).join('')}</div></div>${S.demo?'<div id="demo"><span>Beispiel: Namen, Vereine und Ergebnisse sind erfunden.</span><button class="ghost" data-demo="0">Beispiel beenden</button></div>':''}<div id="out">${o}</div>${S.demo?'':`<p class="src">Stand: ${esc(g.stand)} Uhr, Quelle: <a href="https://chess-results.com/tnr${+g.tnr}.aspx?lan=0">Chess-Results</a></p>`}`;
+  $('detail').innerHTML=`<div class="head"><div><h2>${esc(g.name)}</h2><p>${sys(v)}, ${v.runden} Runden, ${g.beginn===g.ende?'nur am '+esc(g.ende):esc(g.beginn)+' bis '+esc(g.ende)}, <a ${aus(AUS.find(a=>a.ids.includes(g.id)))}>Ausschreibung (PDF)</a></p></div><div class="tabs" role="tablist">${T.map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${k===tab}">${t}</button>`).join('')}</div></div><div id="out">${o}</div><p class="src">Stand: ${esc(g.stand)} Uhr, Quelle: <a href="https://chess-results.com/tnr${+g.tnr}.aspx?lan=0">Chess-Results</a></p>`;
 }
 function clubs(){
   const m={};D.gruppen.forEach(g=>g.spieler.forEach(s=>{if(s.verein)m[s.verein]=(m[s.verein]||0)+1}));
@@ -138,7 +136,6 @@ document.addEventListener('click',e=>{
   if(b.id==='go'){const p=$('aus');p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden)}
   else if(d.tab){S.tab=d.tab;detail();$('detail').querySelector(`[data-tab="${d.tab}"]`).focus()}
   else if(d.rd){S.rd=+d.rd;detail();$('detail').querySelector(`[data-rd="${d.rd}"]`).focus()}
-  else if(d.demo){S.demo=d.demo==='1';S.rd=0;if(!S.demo)S.tab='';detail()}
   else if(d.clear){S.q=$('q').value='';draw()}
   else if(d.club){S.q=$('q').value=d.club;draw();$('detail').scrollIntoView()}
 });
@@ -147,8 +144,9 @@ addEventListener('hashchange',()=>{if(D){const a=S.ak;route();draw();if(S.go||a!
 const t=new Date(),dd=Math.round((new Date(2027,0,2)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
 if(dd>0)$('when').textContent+=dd===1?', morgen geht es los':`, noch ${dd} Tage`;
 $('aus').firstChild.innerHTML=AUS.map(a=>`<li><a ${aus(a)}><b>${a.name}</b><span>${a.termin}, PDF</span></a></li>`).join('');
+const FOLGE=['u18','u18w','u16','u14','u14w','u12','u12w','u10','u10w','einsteiger'],platz=g=>{const i=FOLGE.indexOf(g.id);return i<0?FOLGE.length:i};
 let raw;
-const load=async()=>{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw 0;const t=await r.text();if(t===raw)return false;D=JSON.parse(t);raw=t;return true};
+const load=async()=>{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw 0;const t=await r.text();if(t===raw)return false;D=JSON.parse(t);raw=t;D.gruppen.sort((a,b)=>platz(a)-platz(b));return true};
 const refresh=async()=>{try{if(await load()){draw();clubs()}}catch{}};
 const start=async()=>{
   try{await load()}catch{$('detail').innerHTML='<p>Die Turnierdaten konnten nicht geladen werden. Bitte lade die Seite neu.</p>';return}
