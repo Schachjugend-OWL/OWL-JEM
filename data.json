@@ -372,7 +372,7 @@
    "system": "schweizer",
    "runden": 7,
    "ende": "04.01.",
-   "stand": "22.12.2026, 23:50",
+   "stand": "30.12.2026, 00:14",
    "figur": "knight",
    "spieler": [
     {
@@ -413,60 +413,72 @@
     },
     {
      "nr": 7,
+     "name": "Matthew Thiessen",
+     "nwz": 1273,
+     "verein": "Spvg. Versmold 1945"
+    },
+    {
+     "nr": 8,
      "name": "Hendrik Pham",
      "nwz": 1251,
      "verein": "LSV Turm Lippstadt"
     },
     {
-     "nr": 8,
+     "nr": 9,
      "name": "Nolan Bach Tran",
      "nwz": 1215,
      "verein": "SK Minden 08"
     },
     {
-     "nr": 9,
+     "nr": 10,
      "name": "Timo Braunsdorf",
      "nwz": 1203,
      "verein": "Rhedaer SV von 1931"
     },
     {
-     "nr": 10,
+     "nr": 11,
      "name": "Mathias Homme",
      "nwz": 1195,
      "verein": "Bielefelder SK von 1883"
     },
     {
-     "nr": 11,
+     "nr": 12,
      "name": "Sebastian Pahl",
      "nwz": 1172,
      "verein": "Bielefelder SK von 1883"
     },
     {
-     "nr": 12,
+     "nr": 13,
      "name": "Lian Hertenstein",
      "nwz": 1167,
      "verein": "SF Lieme"
     },
     {
-     "nr": 13,
+     "nr": 14,
+     "name": "Mattis Willem Thies",
+     "nwz": 1156,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 15,
      "name": "Liam Nils Bates",
      "nwz": 1104,
      "verein": "Gütersloher SV von 1923"
     },
     {
-     "nr": 14,
+     "nr": 16,
      "name": "Friedrich Benedikt Bellin",
      "nwz": 0,
      "verein": "Herforder SV Königsspringer"
     },
     {
-     "nr": 15,
+     "nr": 17,
      "name": "Louis Hertenstein",
      "nwz": 0,
      "verein": "SF Lieme"
     },
     {
-     "nr": 16,
+     "nr": 18,
      "name": "Jonathan Hugo Löll",
      "nwz": 0,
      "verein": "SC Porta Westfalica 1950"
