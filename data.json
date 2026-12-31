@@ -606,7 +606,7 @@
    "system": "rundenturnier",
    "runden": 5,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:46",
+   "stand": "31.12.2026, 16:02",
    "figur": "bishop",
    "spieler": [
     {
@@ -636,12 +636,6 @@
     {
      "nr": 5,
      "name": "Adelina Rein",
-     "nwz": 0,
-     "verein": "SC Porta Westfalica 1950"
-    },
-    {
-     "nr": 6,
-     "name": "Lilith Walter",
      "nwz": 0,
      "verein": "SC Porta Westfalica 1950"
     }
