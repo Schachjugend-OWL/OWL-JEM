@@ -8,20 +8,20 @@
    "system": "rundenturnier",
    "runden": 7,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:41",
+   "stand": "02.01.2027, 13:45",
    "figur": "king",
    "spieler": [
     {
      "nr": 1,
-     "name": "Lukas Wolek",
-     "nwz": 2009,
-     "verein": "SK Blauer Springer Paderborn"
-    },
-    {
-     "nr": 2,
      "name": "Nico Benjamin Glatt",
      "nwz": 1954,
      "verein": "SK Stukenbrock 1969"
+    },
+    {
+     "nr": 2,
+     "name": "Niclas Tegethoff",
+     "nwz": 1903,
+     "verein": "SK Blauer Springer Paderborn"
     },
     {
      "nr": 3,
@@ -37,30 +37,57 @@
     },
     {
      "nr": 5,
-     "name": "Niclas Tegethoff",
-     "nwz": 1903,
-     "verein": "SK Blauer Springer Paderborn"
-    },
-    {
-     "nr": 6,
      "name": "Henry Leinen",
      "nwz": 1863,
      "verein": "Herforder SV Königsspringer"
     },
     {
-     "nr": 7,
-     "name": "Tim Maiwald",
-     "nwz": 1793,
-     "verein": "SG Bünde 1945"
-    },
-    {
-     "nr": 8,
+     "nr": 6,
      "name": "Azzam Fahmi",
      "nwz": 1748,
      "verein": "Bielefelder SK von 1883"
+    },
+    {
+     "nr": 7,
+     "name": "Lukas Wolek",
+     "nwz": 2009,
+     "verein": "SK Blauer Springer Paderborn"
+    },
+    {
+     "nr": 8,
+     "name": "Tim Maiwald",
+     "nwz": 1793,
+     "verein": "SG Bünde 1945"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": 8,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 7,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 4,
+      "schwarz": 5,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -72,7 +99,7 @@
    "system": "schweizer",
    "runden": 7,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:42",
+   "stand": "02.01.2027, 13:59",
    "figur": "queen",
    "spieler": [
     {
@@ -160,7 +187,52 @@
      "verein": "SG Kirchlengern 1991"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": 8,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 9,
+      "schwarz": 2,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 10,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 11,
+      "schwarz": 4,
+      "ergebnis": ""
+     },
+     {
+      "brett": 5,
+      "weiss": 5,
+      "schwarz": 12,
+      "ergebnis": ""
+     },
+     {
+      "brett": 6,
+      "weiss": 13,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 7,
+      "weiss": 7,
+      "schwarz": 14,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -172,7 +244,7 @@
    "system": "schweizer",
    "runden": 7,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:43",
+   "stand": "02.01.2027, 13:57",
    "figur": "rook",
    "spieler": [
     {
@@ -260,7 +332,52 @@
      "verein": "SG Bünde 1945"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": 8,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 9,
+      "schwarz": 2,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 10,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 11,
+      "schwarz": 4,
+      "ergebnis": ""
+     },
+     {
+      "brett": 5,
+      "weiss": 5,
+      "schwarz": 12,
+      "ergebnis": ""
+     },
+     {
+      "brett": 6,
+      "weiss": 13,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 7,
+      "weiss": 7,
+      "schwarz": 14,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -272,7 +389,7 @@
    "system": "schweizer",
    "runden": 7,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:43",
+   "stand": "02.01.2027, 13:56",
    "figur": "bishop",
    "spieler": [
     {
@@ -360,7 +477,52 @@
      "verein": "SG Bünde 1945"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 8,
+      "schwarz": 1,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 9,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 10,
+      "schwarz": 3,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 4,
+      "schwarz": 11,
+      "ergebnis": ""
+     },
+     {
+      "brett": 5,
+      "weiss": 12,
+      "schwarz": 5,
+      "ergebnis": ""
+     },
+     {
+      "brett": 6,
+      "weiss": 6,
+      "schwarz": 13,
+      "ergebnis": ""
+     },
+     {
+      "brett": 7,
+      "weiss": 14,
+      "schwarz": 7,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -372,7 +534,7 @@
    "system": "schweizer",
    "runden": 7,
    "ende": "04.01.",
-   "stand": "30.12.2026, 00:14",
+   "stand": "02.01.2027, 13:55",
    "figur": "knight",
    "spieler": [
     {
@@ -484,7 +646,64 @@
      "verein": "SC Porta Westfalica 1950"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": 10,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 11,
+      "schwarz": 2,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 12,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 13,
+      "schwarz": 4,
+      "ergebnis": ""
+     },
+     {
+      "brett": 5,
+      "weiss": 5,
+      "schwarz": 14,
+      "ergebnis": ""
+     },
+     {
+      "brett": 6,
+      "weiss": 15,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 7,
+      "weiss": 7,
+      "schwarz": 16,
+      "ergebnis": ""
+     },
+     {
+      "brett": 8,
+      "weiss": 17,
+      "schwarz": 8,
+      "ergebnis": ""
+     },
+     {
+      "brett": 9,
+      "weiss": 9,
+      "schwarz": 18,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -496,26 +715,26 @@
    "system": "rundenturnier",
    "runden": 5,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:45",
+   "stand": "02.01.2027, 13:45",
    "figur": "king",
    "spieler": [
     {
      "nr": 1,
-     "name": "Florentine Gruber",
-     "nwz": 1788,
-     "verein": "SchachAkademie Paderborn"
-    },
-    {
-     "nr": 2,
      "name": "Lotta Sophie Kowalzik",
      "nwz": 1726,
      "verein": "SK Turm Lage 1926"
     },
     {
+     "nr": 2,
+     "name": "Jette Ristock",
+     "nwz": 1135,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
      "nr": 3,
-     "name": "Stascha Milivojevic",
-     "nwz": 1553,
-     "verein": "SV Bad Oeynhausen"
+     "name": "Florentine Gruber",
+     "nwz": 1788,
+     "verein": "SchachAkademie Paderborn"
     },
     {
      "nr": 4,
@@ -525,18 +744,39 @@
     },
     {
      "nr": 5,
-     "name": "Liv Girod",
-     "nwz": 1531,
-     "verein": "Brackweder SK von 1924"
+     "name": "Stascha Milivojevic",
+     "nwz": 1553,
+     "verein": "SV Bad Oeynhausen"
     },
     {
      "nr": 6,
-     "name": "Jette Ristock",
-     "nwz": 1135,
-     "verein": "SC Porta Westfalica 1950"
+     "name": "Liv Girod",
+     "nwz": 1531,
+     "verein": "Brackweder SK von 1924"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 5,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 4,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -548,20 +788,20 @@
    "system": "rundenturnier",
    "runden": 7,
    "ende": "05.01.",
-   "stand": "22.12.2026, 23:45",
+   "stand": "02.01.2027, 13:49",
    "figur": "rook",
    "spieler": [
     {
      "nr": 1,
-     "name": "Viktoria Neumann",
-     "nwz": 1622,
-     "verein": "SC Porta Westfalica 1950"
+     "name": "Amalia Kindermann",
+     "nwz": 1391,
+     "verein": "Bielefelder SK von 1883"
     },
     {
      "nr": 2,
-     "name": "Maya Sue McCann",
-     "nwz": 1483,
-     "verein": "Gütersloher SV von 1923"
+     "name": "Enna Bierhenke",
+     "nwz": 1381,
+     "verein": "SF Lieme"
     },
     {
      "nr": 3,
@@ -571,30 +811,57 @@
     },
     {
      "nr": 4,
-     "name": "Svea Lindhorst",
-     "nwz": 1456,
-     "verein": "SF Lieme"
-    },
-    {
-     "nr": 5,
      "name": "Fides Salome Salloch",
      "nwz": 1433,
      "verein": "SG Freibauer Lübbecke"
     },
     {
+     "nr": 5,
+     "name": "Maya Sue McCann",
+     "nwz": 1483,
+     "verein": "Gütersloher SV von 1923"
+    },
+    {
      "nr": 6,
-     "name": "Amalia Kindermann",
-     "nwz": 1391,
-     "verein": "Bielefelder SK von 1883"
+     "name": "Viktoria Neumann",
+     "nwz": 1622,
+     "verein": "SC Porta Westfalica 1950"
     },
     {
      "nr": 7,
-     "name": "Enna Bierhenke",
-     "nwz": 1381,
+     "name": "Svea Lindhorst",
+     "nwz": 1456,
      "verein": "SF Lieme"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": null,
+      "ergebnis": "0"
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 7,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 6,
+      "ergebnis": ""
+     },
+     {
+      "brett": 4,
+      "weiss": 4,
+      "schwarz": 5,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -606,7 +873,7 @@
    "system": "rundenturnier",
    "runden": 5,
    "ende": "04.01.",
-   "stand": "31.12.2026, 16:02",
+   "stand": "02.01.2027, 13:51",
    "figur": "bishop",
    "spieler": [
     {
@@ -617,21 +884,21 @@
     },
     {
      "nr": 2,
+     "name": "Charlotte Neumann",
+     "nwz": 1139,
+     "verein": "SC Porta Westfalica 1950"
+    },
+    {
+     "nr": 3,
      "name": "Annelie Goedeke",
      "nwz": 1318,
      "verein": "Rhedaer SV von 1931"
     },
     {
-     "nr": 3,
+     "nr": 4,
      "name": "Kayle Lis McCann",
      "nwz": 1149,
      "verein": "Gütersloher SV von 1923"
-    },
-    {
-     "nr": 4,
-     "name": "Charlotte Neumann",
-     "nwz": 1139,
-     "verein": "SC Porta Westfalica 1950"
     },
     {
      "nr": 5,
@@ -640,7 +907,28 @@
      "verein": "SC Porta Westfalica 1950"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": null,
+      "ergebnis": "0"
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 5,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 4,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
@@ -652,20 +940,20 @@
    "system": "rundenturnier",
    "runden": 5,
    "ende": "04.01.",
-   "stand": "22.12.2026, 23:49",
+   "stand": "02.01.2027, 13:53",
    "figur": "knight",
    "spieler": [
     {
      "nr": 1,
-     "name": "Mia Müller",
-     "nwz": 1170,
-     "verein": "SC Porta Westfalica 1950"
-    },
-    {
-     "nr": 2,
      "name": "Elizia Bade",
      "nwz": 0,
      "verein": "SchachAkademie Paderborn"
+    },
+    {
+     "nr": 2,
+     "name": "Mia Müller",
+     "nwz": 1170,
+     "verein": "SC Porta Westfalica 1950"
     },
     {
      "nr": 3,
@@ -686,7 +974,28 @@
      "verein": "SC Porta Westfalica 1950"
     }
    ],
-   "paarungen": [],
+   "paarungen": [
+    [
+     {
+      "brett": 1,
+      "weiss": 1,
+      "schwarz": null,
+      "ergebnis": "0"
+     },
+     {
+      "brett": 2,
+      "weiss": 2,
+      "schwarz": 5,
+      "ergebnis": ""
+     },
+     {
+      "brett": 3,
+      "weiss": 3,
+      "schwarz": 4,
+      "ergebnis": ""
+     }
+    ]
+   ],
    "tabelle": [],
    "beginn": "02.01."
   },
